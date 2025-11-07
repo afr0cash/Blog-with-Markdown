@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog with Markdown - Day 33</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Sage's Blog</h1>
+            <p class="subtitle">Day 33 of 100 days of code challenge</p>
+        </header>
+
+        <!-- Blog List View -->
+        <div class="blog-list" id="blogList">
+            <div class="posts-grid" id="postsGrid">
+                <!-- Posts will be dynamically added here -->
+            </div>
+        </div>
+
+        <!-- Blog Post View -->
+        <div class="blog-post-view" id="blogPostView" style="display: none;">
+            <button class="back-btn" id="backBtn">← Back to Posts</button>
+            <article class="post-content" id="postContent">
+                <!-- Post content will be rendered here -->
+            </article>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
